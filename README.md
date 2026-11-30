@@ -1,27 +1,28 @@
-# Hospital Readmissions Analysis
+# Hospital Readmissions
 
-Which diabetic patients are readmitted to the hospital within 30 days, across 130 US hospitals.
+Which diabetic patients are readmitted to the hospital within 30 days, and can we predict it?
 
-**Status:** in progress · Level 3 · business analytics · Project 10 of 10 in my [data analysis portfolio](https://github.com/ElpidioG/DataAnalysis)
+**Status:** in progress · Level 3 · machine learning on biomedical data · Project 9 of 10 in my [data analysis portfolio](https://github.com/ElpidioG/DataAnalysis)
 
 **Live dashboard:** coming soon
 
 ## Business questions
 
 1. What share of patients are readmitted within 30 days?
-2. How do age, length of stay and number of medications relate to readmission?
+2. How do age, length of stay, medications and prior visits relate to readmission?
 3. Does checking HbA1c (a blood sugar test) go with fewer readmissions?
-4. Which admission sources and discharge types have the highest readmission rates?
+4. How well can a model flag patients likely to come back, and which features drive it?
 
 ## Features
 
 - [ ] Map ID codes to readable labels using `IDS_mapping.csv`
-- [ ] Handle `?` as missing values and drop columns that are mostly empty
-- [ ] Readmission rate (<30 days) overall and by age group
-- [ ] Readmission vs length of stay, number of medications and prior visits
+- [ ] Handle `?` as missing values and drop mostly empty columns
+- [ ] Readmission rate (<30 days) overall and by age group, admission source and discharge type
 - [ ] HbA1c tested vs not tested comparison
-- [ ] Readmission by admission source and discharge type
-- [ ] Streamlit dashboard with filters by age, gender and admission type
+- [ ] Encode categorical features and handle class imbalance
+- [ ] Train logistic regression and gradient boosting; compare with ROC-AUC
+- [ ] Feature importance chart
+- [ ] Streamlit dashboard with filters and the model's risk score
 
 ## Dataset
 
@@ -34,11 +35,12 @@ Which diabetic patients are readmitted to the hospital within 30 days, across 13
 
 - Python 3
 - pandas
+- scikit-learn
 - Plotly
 - Streamlit
 - Jupyter
 
-**Concepts:** Messy real-world data, code-to-label mapping, rates by group, interactive charts, dashboards
+**Concepts:** Messy real-world data, categorical encoding, class imbalance, gradient boosting, dashboards
 
 ## Run locally
 
